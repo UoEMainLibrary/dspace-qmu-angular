@@ -541,7 +541,7 @@ export class SectionsService {
    * @param sectionType
    */
   public getIsInformational(sectionType: SectionsType): boolean {
-    if (sectionType === SectionsType.OpfPolicies) {
+    if (sectionType === SectionsType.SherpaPolicies) {
       return true;
     } else {
       return false;

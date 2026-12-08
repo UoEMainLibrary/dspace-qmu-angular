@@ -5,7 +5,7 @@ export enum SectionsType {
   License = 'license',
   CcLicense = 'cclicense',
   AccessesCondition = 'accessCondition',
-  OpfPolicies = 'opfPolicy',
+  SherpaPolicies = 'sherpaPolicy',
   Identifiers = 'identifiers',
   Collection = 'collection',
   CoarNotify = 'coarnotify',

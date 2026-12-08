@@ -75,8 +75,8 @@ describe('DsDynamicLookupRelationModalComponent', () => {
       hierarchical: false,
     }),
     Object.assign(new ExternalSource(), {
-      id: 'opfPublisher',
-      name: 'opfPublisher',
+      id: 'sherpaPublisher',
+      name: 'sherpaPublisher',
       hierarchical: false,
     }),
   ];
@@ -102,7 +102,7 @@ describe('DsDynamicLookupRelationModalComponent', () => {
       relationshipType: 'isAuthorOfPublication',
       nameVariants: true,
       searchConfiguration: 'personConfig',
-      externalSources: ['orcidV2', 'opfPublisher'],
+      externalSources: ['orcidV2', 'sherpaPublisher'],
     });
     nameVariant = 'Doe, J.';
     metadataField = 'dc.contributor.author';
