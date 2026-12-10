@@ -6901,3 +6901,9 @@
 
   "item.preview.organization.alternateName": "Alternative name",
 }
+
+  // Custom menu sections
+  "menu.section.browse_global_by_qmuauthor": "By QMU Author",
+
+  "menu.section.browse_global_by_researchcentre": "By Research Centre",
+  // Custom menu sections end
