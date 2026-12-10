@@ -6907,3 +6907,9 @@
 
   "menu.section.browse_global_by_researchcentre": "By Research Centre",
   // Custom menu sections end
+
+    // Custom browse metadata
+  "browse.metadata.qmuauthor": "QMU Author",
+
+  "browse.metadata.researchcentre": "Research Centre",
+  // Custom browse metadata end
